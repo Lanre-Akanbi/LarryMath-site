@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Jamiu's Maths Room</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <a class="brand" href="#/home"><span class="logo">＋×</span> <span data-site="name"></span></a>
+  <button id="menuBtn" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="#/home">Home</a><a href="#/courses">Courses</a><a href="#/resources">Resources</a>
+    <a href="#/help">Help</a><a href="#/about">About</a><a href="#/contact">Contact</a>
+    <a class="btn ghost" href="#/join">Join a class</a><a class="btn" href="#/teach">Teach</a>
+  </nav>
+</header>
+<div id="banner" hidden></div>
+<main id="main" tabindex="-1">
+
+<section class="page" id="p-home">
+  <div class="hero">
+    <div>
+      <h1>Maths makes sense when we <mark>work it out together</mark>.</h1>
+      <p>Live online lessons for Grades 5, 6 and 7, with a shared whiteboard, voice and video, and lesson files in one place.</p>
+      <p><a class="btn big" href="#/join">I'm a student</a> <a class="btn big ghost" href="#/teach">I'm the teacher</a></p>
+    </div>
+    <div class="board-art" aria-hidden="true"><span>¾ + ⅛ = ?</span><span>A = l × w</span><span>3x + 4 = 19</span></div>
+  </div>
+  <h2>Inside the classroom</h2>
+  <div class="grid">
+    <article><b>🎥 Voice, video and screen sharing</b><p>Talk, show your working on camera, or share your screen.</p></article>
+    <article><b>✏️ Maths whiteboard</b><p>Pen, shapes, text and a squared grid. The teacher chooses when students may draw.</p></article>
+    <article><b>📄 Document sharing</b><p>The teacher sends worksheets to the class. Students hand work back privately.</p></article>
+    <article><b>🔗 Invite by link</b><p>No student accounts. The teacher approves each person before they enter.</p></article>
+    <article><b>✋ Hands up and chat</b><p>Ask a question without interrupting.</p></article>
+  </div>
+  <h2>How a lesson works</h2>
+  <ol class="steps"><li>The teacher opens <b>Teach</b> and starts the class.</li><li>The teacher sends the invite link to parents or students.</li><li>Students open the link and type their first name.</li><li>The teacher admits them and the lesson begins.</li></ol>
+</section>
+
+<section class="page" id="p-courses">
+  <h1>Courses</h1><p>Sample outlines. Edit them to match your scheme of work.</p>
+  <div class="grid">
+    <article><b>Grade 5</b><p>Place value, fractions and decimals, angles, area and perimeter, handling data.</p></article>
+    <article><b>Grade 6</b><p>Ratio and proportion, percentages, early algebra, volume, averages.</p></article>
+    <article><b>Grade 7</b><p>Integers, expressions and equations, geometry, probability, statistics.</p></article>
+  </div>
+</section>
+
+<section class="page" id="p-resources">
+  <h1>Learning resources</h1><p>Outside websites. Check each one before assigning it. Some may ask for an account.</p>
+  <div class="grid links" id="resList"></div>
+</section>
+
+<section class="page" id="p-help">
+  <h1>Help centre</h1>
+  <details open><summary>How do I join?</summary><p>Open the link your teacher sent. Type your first name, choose whether to use your microphone and camera, and wait to be admitted.</p></details>
+  <details><summary>My camera or microphone doesn't work</summary><p>Allow access when the browser asks. If you blocked it, open the site settings from the address bar, allow it, and reload. Close other apps that are using the camera.</p></details>
+  <details><summary>It says the class isn't open</summary><p>Your teacher may not have started yet. Check the link, then try again.</p></details>
+  <details><summary>I can't connect, or the video is poor</summary><p>Use an up-to-date Chrome, Edge or Safari. Try another network, because some school or office networks block live calls. Turning cameras off helps on slow connections.</p></details>
+  <details><summary>Are lessons saved?</summary><p>This site doesn't record lessons. Teachers should save the whiteboard before ending class. Chat and shared files disappear from the classroom when it closes. People can still keep downloads or screenshots.</p></details>
+</section>
+
+<section class="page" id="p-about">
+  <h1>About</h1>
+  <p><span data-site="teacher"></span> is a mathematics teacher working with Grades 5, 6 and 7.</p>
+  <h2>Our approach</h2><p>We start with objects and pictures, then move to symbols. Every student gets time to explain their thinking, and mistakes help us learn.</p>
+  <h2>Class rules</h2><ul><li>Be kind and respectful.</li><li>Mute when you aren't speaking.</li><li>Use your real first name.</li><li>Don't share the class link or record others.</li></ul>
+</section>
+
+<section class="page" id="p-contact"><h1>Contact</h1><p>Parents and carers can reach the teacher here.</p><p id="contactLine"></p></section>
+
+<section class="page" id="p-parents">
+  <h1>Parents and carers</h1>
+  <ul><li>Help your child join from a quiet, shared space at home.</li><li>Check headphones, battery and internet before the lesson.</li><li>Tell your child to tell you or the teacher if anything makes them uncomfortable.</li><li>Ask the teacher about lesson times, homework and progress through the <a href="#/contact">contact page</a>.</li></ul>
+</section>
+
+<section class="page" id="p-safety">
+  <h1>Online safety and safeguarding</h1><p class="note">Starter text. Adapt it to your school's and local safeguarding policy before use.</p>
+  <ul><li>Students enter only after the teacher admits them. Check names carefully.</li><li>A parent or carer should agree before a child takes part, and be nearby.</li><li>Cameras are optional.</li><li>The teacher can mute chat, turn off student drawing, or remove anyone.</li><li>No private one-to-one lessons without a parent's knowledge and any approval your school requires.</li><li>If a child may be in immediate danger, contact local emergency services. Report other concerns to your designated safeguarding lead.</li></ul>
+</section>
+
+<section class="page" id="p-privacy">
+  <h1>Privacy notice</h1><p class="note">Starter text, not legal advice. Have it checked against the rules that apply to you.</p>
+  <p>The site asks for no student account. A student's chosen name, voice, video, chat, drawings and files travel between the student's browser and the teacher's browser during class. The teacher's browser passes classroom content on to other students. Files handed in go to the teacher only.</p>
+  <p>Connections use the free public PeerJS service to introduce browsers to each other, and may use outside STUN or relay servers. These services, and the website host, can process technical data such as IP addresses. Direct connections can also reveal IP addresses between participants.</p>
+  <p>The site sets no advertising or analytics code. The teacher's browser stores the class code so the invite link stays the same. The site doesn't record lessons.</p>
+</section>
+
+<section class="page" id="p-terms">
+  <h1>Terms of use</h1><p class="note">Starter text. Review before publishing.</p>
+  <ul><li>Use the classroom for learning.</li><li>Under-18s need a parent or carer's permission.</li><li>Don't record, copy or share other people's images, voices or work without permission.</li><li>Share only material you have the right to use.</li><li>The teacher may remove anyone who disrupts a lesson.</li><li>Service isn't guaranteed. Agree a backup way to reach the class.</li></ul>
+</section>
+
+<section class="page" id="p-accessibility">
+  <h1>Accessibility</h1><p>The site adapts to phones and supports keyboard navigation of pages and controls. Drawing needs a mouse, pen or touch. There are no live captions, and the whiteboard isn't readable by screen readers, so ask the teacher for lesson notes. Tell us about any barrier through the <a href="#/contact">contact page</a>.</p>
+</section>
+
+<section class="page" id="p-join">
+  <div class="card">
+    <h1>Join a class</h1>
+    <form id="joinForm">
+      <label>Class code or invite link<input id="joinCode" required autocomplete="off"></label>
+      <label>Your first name<input id="joinName" required maxlength="30" autocomplete="given-name"></label>
+      <label class="check"><input type="checkbox" id="useMic" checked> Use my microphone</label>
+      <label class="check"><input type="checkbox" id="useCam"> Use my camera</label>
+      <label class="check"><input type="checkbox" required id="agree"> <span>I have permission to join and will follow the <a href="#/safety">safety rules</a>.</span></label>
+      <button class="btn big">Ask to join</button>
+    </form>
+  </div>
+</section>
+
+<section class="page" id="p-teach">
+  <div class="card">
+    <h1>Start your class</h1>
+    <p>Keep this tab open for the whole lesson. Your browser runs the classroom.</p>
+    <label>Name students will see<input id="teacherName" maxlength="40"></label>
+    <label>Invite link<input id="inviteField" readonly></label>
+    <p><button class="btn ghost" id="copyInvite">Copy link</button> <button class="btn ghost" id="newCode">Make a new link</button></p>
+    <p class="note">The link stays the same on this browser until you make a new one. Make a new one if it reaches someone it shouldn't.</p>
+    <button class="btn big" id="startBtn">Start class</button>
+  </div>
+</section>
+</main>
+
+<div id="room" hidden>
+  <div class="rbar">
+    <strong id="roomTitle">Classroom</strong><span id="status" role="status"></span>
+    <span class="spacer"></span>
+    <button id="micBtn">🎙 Mic</button><button id="camBtn">📷 Camera</button>
+    <button id="shareBtn" class="teacher">🖥 Share screen</button>
+    <button id="handBtn" class="student">✋ Raise hand</button>
+    <button id="inviteBtn" class="teacher">🔗 Copy invite</button>
+    <button id="leaveBtn" class="danger">Leave</button>
+  </div>
+  <div id="waiting" hidden></div>
+  <div class="rmain">
+    <div class="stage">
+      <div class="tabs"><button data-tab="board" class="on">Whiteboard</button><button data-tab="video">Video</button><button data-tab="docs">Documents <b id="docCount"></b></button></div>
+      <div class="pane" id="pane-board">
+        <div class="tools" id="tools">
+          <button data-tool="pen" class="on">Pen</button><button data-tool="line">Line</button><button data-tool="rect">Rectangle</button><button data-tool="oval">Oval</button><button data-tool="text">Text</button><button data-tool="erase">Eraser</button>
+          <input type="color" id="color" value="#17324d" aria-label="Colour">
+          <select id="size" aria-label="Thickness"><option value="3">Thin</option><option value="6" selected>Medium</option><option value="12">Thick</option></select>
+          <button id="undoBtn">Undo my last</button><button id="gridBtn">Grid</button><button id="saveBtn">Save image</button>
+          <button id="clearBtn" class="teacher">Clear all</button>
+          <label class="teacher check"><input type="checkbox" id="allowDraw"> Students may draw</label>
+        </div>
+        <div class="canvasWrap"><canvas id="gridLayer" width="1600" height="900"></canvas><canvas id="board" width="1600" height="900" aria-label="Shared whiteboard"></canvas></div>
+      </div>
+      <div class="pane" id="pane-video" hidden>
+        <div id="videos">
+          <figure id="mainFig"><video id="mainVideo" autoplay playsinline></video><figcaption id="mainCap"></figcaption></figure>
+        </div>
+      </div>
+      <div class="pane" id="pane-docs" hidden>
+        <p><label class="btn" id="fileLabel">Share a file<input type="file" id="fileInput" hidden></label> <span class="note" id="fileHint"></span></p>
+        <ul id="docList"></ul><div id="preview"></div>
+      </div>
+      <button id="soundBtn" class="btn" hidden>🔊 Tap to hear the class</button>
+    </div>
+    <aside>
+      <h3>People</h3><ul id="people"></ul>
+      <label class="teacher check"><input type="checkbox" id="allowChat" checked> Student chat on</label>
+      <h3>Class chat</h3><div id="chatLog" aria-live="polite"></div>
+      <form id="chatForm"><input id="chatInput" maxlength="500" placeholder="Type a message" aria-label="Message" autocomplete="off"><button>Send</button></form>
+    </aside>
+  </div>
+  <div id="audios"></div>
+</div>
+
+<footer id="foot">
+  <nav><a href="#/parents">Parents</a><a href="#/safety">Safety</a><a href="#/privacy">Privacy</a><a href="#/terms">Terms</a><a href="#/accessibility">Accessibility</a><a href="#/help">Help</a><a href="#/contact">Contact</a></nav>
+  <small>© 2026 <span data-site="name"></span></small>
+</footer>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="peerjs.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
